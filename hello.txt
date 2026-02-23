@@ -1,7 +1,39 @@
-Learning Git!
-
-Experimental change
-
-changee
-
-ui change
+===============================================
+Inventory Report - Current Stock Status
+===============================================
+NAME                            QTY     PRICE    CATEGORY
+------------------------------  ----    -------  --------------------
+Butter Coconut                    12       7.45  BISCUITS
+Cheezy                             3      10.00  CHIPS
+Combi                              4       7.10  BISCUITS
+Corned Beef                       10      42.10  CANNED GOODS
+Cracklings                        10       9.00  CHIPS
+Downy                             12       6.00  CLEANING
+Energen                           12      13.25  POWDERED DRINKS
+Hansel Crackers                   12       7.75  BISCUITS
+Kopiko Black                      12      13.50  POWDERED DRINKS
+Kopiko Blanca                     12      13.50  POWDERED DRINKS
+Kopiko Brown                      12      13.50  POWDERED DRINKS
+Ligo Sardines                     10      24.95  CANNED GOODS
+Lorins Patis                      10      14.70  COOKING
+Mang Juan                         10      10.00  CHIPS
+Meat Loaf                         10      31.00  CANNED GOODS
+Mega Sardines                     10      24.95  CANNED GOODS
+Nescafe Stick                     24       1.60  POWDERED DRINKS
+Oil Bottled                       12      34.00  COOKING
+Pier 28                           10       9.00  CHIPS
+Potato Chips                       1       9.00  CHIPS
+Red Horse                         12      67.00  BEVERAGES
+Royal Solo                        12      12.00  BEVERAGES
+SS Soy Sauce                      10       9.65  COOKING
+SS Vinegar                        10      11.70  COOKING
+Safe Guard                        15      19.45  CLEANING
+Skyflakes                          4      12.50  BISCUITS
+Sprite Kasalo                     12      30.45  BEVERAGES
+Sprite Solo                       12      12.00  BEVERAGES
+Tide powder                       12      12.45  CLEANING
+Todo Pack                         10      12.60  CLEANING
+UFC Ketchup                       12      13.00  COOKING
+Youngstown Sardines               10      24.95  CANNED GOODS
+Zest-O                            12      12.00  BEVERAGES
+Zonrox Original                   10      25.85  CLEANING
